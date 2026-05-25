@@ -1,0 +1,7 @@
+pandas
+pydantic
+great-expectations
+dbt-core
+requests
+python-dotenv
+pytest
